@@ -8,6 +8,3 @@ __pycache__/
 .ipynb_checkpoints/
 .DS_Store
 Thumbs.db
-
-# private: Andrew's PIE novella lexicon
-lexicon.js

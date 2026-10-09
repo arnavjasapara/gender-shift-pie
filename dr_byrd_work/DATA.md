@@ -74,9 +74,6 @@ Exact commits are pinned in `get_corpora.sh` / `get_corpora.ps1`. Each corpus fo
 WordNets (`setup_wordnets.py`): Open English WordNet 2024, OdeNet (German), OMW Spanish and
 Italian (via the `wn` package), and Princeton WordNet 3.0 (via `nltk`).
 
-**Not downloaded:** Andrew's PIE novella lexicon (`lexicon.js`) is not public. Ask him for it if
-you want to run `code/pie_lexicon_gender.py`.
-
 ## Troubleshooting
 
 - *"git is not recognized"*: install Git and open a new terminal.

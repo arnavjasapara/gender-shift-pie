@@ -26,7 +26,6 @@ bash reproduce/latin.sh                                              # Windows: 
 | `reproduce/` | yes | one pipeline script per language; each writes into `results/` |
 | `annotations/` | yes | hand-made inputs: male/female pairs, Latin gender and animacy fixes, Latin etymons of Romance nouns |
 | `results/` | yes | output tables and logs behind every number in `RESULTS.md` (~5 MB) |
-| `pie_lexicon/` | yes | tagged nouns from Andrew's PIE novella lexicon |
 | `corpora/` | **no** | downloaded corpora (`get_corpora.*`, ~5.5 GB) |
 | `work/` | **no** | prepared corpora and trained models (rebuilt by `reproduce/*.sh`, up to ~15 GB) |
 
@@ -69,7 +68,6 @@ a rerun can differ from `results/` by about ±0.02 in accuracy (tested: a full L
 | `whitaker_gender.py` | cross-checks LASLA genders against Whitaker's Words |
 | `subsample.py` | cuts a corpus to a given size (size-matching) |
 | `downsample.py`, `plant_suffix.py`, `power_curve.py` | calibrations: frequency, fake-suffix detection, power to detect planted meaning–gender links |
-| `pie_lexicon_gender.py` | gender vs. meaning in the PIE novella lexicon (needs Andrew's `lexicon.js`, not in git) |
 
 ## Hand annotations to check
 
