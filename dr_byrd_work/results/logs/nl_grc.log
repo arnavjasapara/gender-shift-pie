@@ -1,0 +1,9 @@
+{'model': 'lemma_nosw_s1.model', 'real_d_FvM': np.float32(-0.6432489), 'null_median_absd': np.float32(0.26728627), 'null_95': np.float32(0.6304533), 'p_vs_null': np.float64(0.04790419161676647)}
+{'model': 'lemma_nosw_s2.model', 'real_d_FvM': np.float32(-0.63418543), 'null_median_absd': np.float32(0.24474926), 'null_95': np.float32(0.5824359), 'p_vs_null': np.float64(0.029940119760479042)}
+{'model': 'lemma_nosw_s3.model', 'real_d_FvM': np.float32(-0.59845364), 'null_median_absd': np.float32(0.24913883), 'null_95': np.float32(0.55134827), 'p_vs_null': np.float64(0.031936127744510975)}
+/home/claude/genderemb/axis_null.py:51: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  p = pd.concat(proj_all, axis=1).mean(1); gg = n.loc[p.index, "gender"]
+M: most 'male':    δῆμος, πόλεμος, λόγος, τρόπος, συλλογισμός, μισθός, νόμος, καιρός, ἀριθμός, νόος, κίνδυνος, βίος
+M: most 'female':  καρπός, λαός, μείς, χορός, φόνος, ποταμός, οἶκος, δόμος, τόκος, πόντος, βωμός, γάμος
+F: most 'male':    δικαιοσύνη, τέχνη, φιλία, τριήρης, ἐπιστήμη, ἀνδρεία, ἐπιμέλεια, εἰρήνη, δύναμις, ὑγίεια, ἀρχή, πολιτεία
+F: most 'female':  φρήν, νύξ, κάθαρσις, ὀδύνη, ὑστέρα, ὥρα, πέτρα, μήτρα, γαστήρ, λίμνη, ἕδρα, χθών

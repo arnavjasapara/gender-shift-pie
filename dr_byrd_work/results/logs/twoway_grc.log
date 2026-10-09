@@ -1,0 +1,15 @@
+RESULT	data_grc_clean M vs F	nA=67	nB=140	acc=0.540	seeds=0.521,0.557,0.543	p=0.348	p_domain=0.542	domain_null_med=0.524
+RESULT	data_grc_clean N vs MF	nA=99	nB=207	acc=0.587	seeds=0.608,0.596,0.558	p=0.015	p_domain=0.010	domain_null_med=0.517
+RESULT	data_grc_clean M2 vs N2	nA=182	nB=128	acc=0.561	seeds=0.561,0.552,0.571	p=0.085	p_domain=0.299	domain_null_med=0.544
+RESULT	data_grc_clean M2 vs F2	nA=229	nB=38	acc=0.580	seeds=0.607,0.573,0.561	p=0.025	p_domain=0.060	domain_null_med=0.523
+RESULT	data_grc_clean M2 vs F2	nA=229	nB=26	acc=0.541	seeds=0.508,0.561,0.554	p=0.403	p_domain=0.746	domain_null_med=0.539
+RESULT	data_grc_prose_clean M vs F	nA=61	nB=147	acc=0.593	seeds=0.557,0.624,0.597	p=0.119	p_domain=0.085	domain_null_med=0.499
+RESULT	data_grc_prose_clean N vs MF	nA=88	nB=208	acc=0.592	seeds=0.636,0.583,0.558	p=0.005	p_domain=0.005	domain_null_med=0.503
+RESULT	data_grc_prose_clean M2 vs N2	nA=134	nB=106	acc=0.543	seeds=0.538,0.520,0.571	p=0.194	p_domain=0.418	domain_null_med=0.532
+RESULT	data_grc_prose_clean M2 vs F2	nA=175	nB=32	acc=0.536	seeds=0.577,0.524,0.507	p=0.050	p_domain=0.050	domain_null_med=0.514
+RESULT	data_grc_prose_clean M2 vs F2	nA=175	nB=20	acc=0.529	seeds=0.528,0.509,0.551	p=0.323	p_domain=0.498	domain_null_med=0.526
+RESULT	data_grc_noAH_clean M vs F	nA=65	nB=128	acc=0.626	seeds=0.613,0.640,0.624	p=0.010	p_domain=0.065	domain_null_med=0.551
+RESULT	data_grc_noAH_clean N vs MF	nA=89	nB=193	acc=0.594	seeds=0.598,0.617,0.566	p=0.015	p_domain=0.025	domain_null_med=0.532
+RESULT	data_grc_noAH_clean M2 vs N2	nA=135	nB=83	acc=0.601	seeds=0.620,0.584,0.598	p=0.010	p_domain=0.035	domain_null_med=0.544
+RESULT	data_grc_noAH_clean M2 vs F2	nA=169	nB=27	acc=0.627	seeds=0.614,0.674,0.594	p=0.025	p_domain=0.015	domain_null_med=0.511
+RESULT	data_grc_noAH_clean M2 vs F2	nA=169	nB=17	acc=0.566	seeds=0.538,0.595,0.564	p=0.279	p_domain=0.483	domain_null_med=0.537

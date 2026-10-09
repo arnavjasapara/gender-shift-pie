@@ -1,0 +1,37 @@
+models: [('lemma_nosw', 1), ('lemma_nosw', 2), ('lemma_nosw', 3), ('lemma_sw', 1), ('lemma_sw', 2), ('lemma_sw', 3), ('surface_nosw', 1), ('surface_nosw', 2), ('surface_nosw', 3), ('surface_sw', 1), ('surface_sw', 2), ('surface_sw', 3)]
+calibration: freq>=130, excluding ['person', 'animal']
+loaded ('lemma_nosw', 1) 2774
+loaded ('lemma_nosw', 2) 2774
+loaded ('lemma_nosw', 3) 2774
+loaded ('lemma_sw', 1) 2774
+loaded ('lemma_sw', 2) 2774
+loaded ('lemma_sw', 3) 2774
+loaded ('surface_nosw', 1) 2772
+loaded ('surface_nosw', 2) 2772
+loaded ('surface_nosw', 3) 2772
+loaded ('surface_sw', 1) 2772
+loaded ('surface_sw', 2) 2772
+loaded ('surface_sw', 3) 2772
+calibration set 520  (opaque -ь MF, freq>=30: {'F': 72, 'M': 35})  broad set 2772
+stem-class-only baseline (balanced acc): 0.956   chance: 0.333
+('lemma_nosw', 1): acc 0.372  a-stem 0.620  sil -0.012
+('lemma_nosw', 2): acc 0.389  a-stem 0.661  sil -0.012
+('lemma_nosw', 3): acc 0.414  a-stem 0.620  sil -0.012
+('lemma_sw', 1): acc 0.654  a-stem 0.704  sil 0.004
+('lemma_sw', 2): acc 0.640  a-stem 0.697  sil 0.003
+('lemma_sw', 3): acc 0.649  a-stem 0.682  sil 0.005
+('surface_nosw', 1): acc 0.780  a-stem 0.740  sil 0.000
+('surface_nosw', 2): acc 0.766  a-stem 0.811  sil 0.001
+('surface_nosw', 3): acc 0.765  a-stem 0.733  sil 0.002
+('surface_sw', 1): acc 0.896  a-stem 0.787  sil 0.060
+('surface_sw', 2): acc 0.882  a-stem 0.789  sil 0.057
+('surface_sw', 3): acc 0.891  a-stem 0.788  sil 0.057
+/home/claude/genderemb/analyze.py:194: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  d["pull_own_rel"] = d["pull_own"] - d[[f"pull_{g}" for g in G]].mean(1)  # net of global drift
+/home/claude/genderemb/analyze.py:198: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  d["seed_noise_abs"] = n.abs().mean(1)
+/home/claude/genderemb/analyze.py:194: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  d["pull_own_rel"] = d["pull_own"] - d[[f"pull_{g}" for g in G]].mean(1)  # net of global drift
+/home/claude/genderemb/analyze.py:198: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  d["seed_noise_abs"] = n.abs().mean(1)
+done

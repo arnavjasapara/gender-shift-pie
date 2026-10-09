@@ -1,0 +1,23 @@
++ python3 analyze.py data_es_clean models_es out_es --minfreq 80 --labeled_only --opaque_class=-e --opaque_genders MF --opaque_minfreq 30 --domain_minfreq 30 --perms 1000
++ python3 analyze.py data_it_clean models_it out_it --minfreq 55 --labeled_only --opaque_class=-e --opaque_genders MF --opaque_minfreq 30 --domain_minfreq 30 --perms 1000
++ python3 axes.py data_es_clean models_es pairs/es.tsv out_axes/es.tsv --minfreq 80 --labeled_only --perms 2000 --save_proj out_axes/es_proj.tsv
++ python3 axes.py data_it_clean models_it pairs/it.tsv out_axes/it.tsv --minfreq 55 --labeled_only --perms 2000 --save_proj out_axes/it_proj.tsv
++ python3 twoway.py data_es_clean models_es 80 1 M F
+RESULT	data_es_clean M vs F	nA=198	nB=228	acc=0.495	seeds=0.492,0.500,0.493	p=0.617	p_domain=0.547	domain_null_med=0.496
++ python3 twoway.py data_it_clean models_it 55 1 M F
+RESULT	data_it_clean M vs F	nA=240	nB=251	acc=0.543	seeds=0.562,0.524,0.543	p=0.020	p_domain=0.060	domain_null_med=0.515
++ python3 twoway.py data_es_clean models_es 80 1 N M --groups romance/latin_source.tsv --lang es
+RESULT	data_es_clean N vs M	nA=57	nB=54	acc=0.440	seeds=0.443,0.452,0.426	p=0.836	p_domain=0.796	domain_null_med=0.493
++ python3 twoway.py data_it_clean models_it 55 1 N M --groups romance/latin_source.tsv --lang it
+RESULT	data_it_clean N vs M	nA=69	nB=70	acc=0.591	seeds=0.634,0.591,0.548	p=0.020	p_domain=0.015	domain_null_med=0.512
++ python3 sexscore.py pairs/es.tsv models_es data_es_clean out_sexscore/spanish.tsv 20
+/home/claude/genderemb/sexscore.py:35: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  out["sex_score"] = S.mean(1); out["lo95"] = S.quantile(.025, axis=1); out["hi95"] = S.quantile(.975, axis=1)
+out_sexscore/spanish.tsv 1593 words
++ python3 sexscore.py pairs/it.tsv models_it data_it_clean out_sexscore/italian.tsv 15
+/home/claude/genderemb/sexscore.py:35: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  out["sex_score"] = S.mean(1); out["lo95"] = S.quantile(.025, axis=1); out["hi95"] = S.quantile(.975, axis=1)
+out_sexscore/italian.tsv 1611 words
++ python3 axis_null.py data_es_clean models_es pairs/es.tsv --minfreq 80 --labeled_only --n_null 500
++ python3 axis_null.py data_it_clean models_it pairs/it.tsv --minfreq 55 --labeled_only --n_null 500
++ echo d

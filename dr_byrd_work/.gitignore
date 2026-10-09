@@ -1,0 +1,13 @@
+# Large inputs and derived files stay out of git (see DATA.md for how to get them)
+corpora/
+work/
+
+# Python / editor clutter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+
+# private: Andrew's PIE novella lexicon
+lexicon.js

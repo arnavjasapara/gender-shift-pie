@@ -1,0 +1,9 @@
+{'model': 'lemma_nosw_s1.model', 'real_d_FvM': np.float32(-0.39575124), 'null_median_absd': np.float32(0.09385709), 'null_95': np.float32(0.2610131), 'p_vs_null': np.float64(0.001996007984031936)}
+{'model': 'lemma_nosw_s2.model', 'real_d_FvM': np.float32(-0.31717435), 'null_median_absd': np.float32(0.09261952), 'null_95': np.float32(0.26548216), 'p_vs_null': np.float64(0.017964071856287425)}
+{'model': 'lemma_nosw_s3.model', 'real_d_FvM': np.float32(-0.31639645), 'null_median_absd': np.float32(0.10944258), 'null_95': np.float32(0.26074332), 'p_vs_null': np.float64(0.011976047904191617)}
+/home/claude/genderemb/axis_null.py:51: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  p = pd.concat(proj_all, axis=1).mean(1); gg = n.loc[p.index, "gender"]
+M: most 'male':    partito, popolo, consiglio, governo, compito, polo, parlamento, voto, organo, regolamento, sindacato, stato
+M: most 'female':  risultato, incidente, esempio, utile, prodotto, aumento, dollaro, milione, metro, prezzo, chilometro, miliardo
+F: most 'male':    giustizia, repubblica, maggioranza, difesa, opposizione, camera, sinistra, regione, costituzione, associazione, corte, proposta
+F: most 'female':  perdita, vacanza, auto, sostanza, quota, notte, operazione, area, acqua, ora, voce, lira

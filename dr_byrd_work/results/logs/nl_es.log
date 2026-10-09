@@ -1,0 +1,9 @@
+{'model': 'lemma_nosw_s1.model', 'real_d_FvM': np.float32(-0.12031111), 'null_median_absd': np.float32(0.087522626), 'null_95': np.float32(0.20537102), 'p_vs_null': np.float64(0.33532934131736525)}
+{'model': 'lemma_nosw_s2.model', 'real_d_FvM': np.float32(-0.15613884), 'null_median_absd': np.float32(0.08749678), 'null_95': np.float32(0.22914685), 'p_vs_null': np.float64(0.2315369261477046)}
+{'model': 'lemma_nosw_s3.model', 'real_d_FvM': np.float32(-0.16151197), 'null_median_absd': np.float32(0.091939434), 'null_95': np.float32(0.2168839), 'p_vs_null': np.float64(0.17365269461077845)}
+/home/claude/genderemb/axis_null.py:51: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  p = pd.concat(proj_all, axis=1).mean(1); gg = n.loc[p.index, "gender"]
+M: most 'male':    honor, julio, fútbol, cargo, domingo, club, estadio, nombre, teatro, título, cine, encuentro
+M: most 'female':  vehículo, impuesto, precio, crecimiento, aumento, uso, sistema, material, producto, tipo, consumo, efecto
+F: most 'male':    presidencia, candidatura, iglesia, casa, república, diciembre, selección, visita, universidad, intención, elección, medalla
+F: most 'female':  materia, red, inversión, medida, venta, agua, enfermedad, producción, cantidad, energía, estructura, carga

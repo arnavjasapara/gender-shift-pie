@@ -1,0 +1,41 @@
+lemma_nosw 1 done
+lemma_nosw 2 done
+lemma_nosw 3 done
+config               lemma_nosw
+valid_animate_d_FvM       1.007
+valid_animate_nF         10.000
+valid_animate_nM        136.000
+share_abstract_F          0.862
+share_abstract_M          0.831
+share_abstract_N          0.678
+sex_FvM_d                -0.479
+sex_FvN_d                -0.228
+sex_MvN_d                 0.245
+sex_NvMF_d                0.090
+sex_FvMN_d               -0.322
+animacy_FvM_d             0.367
+animacy_FvN_d            -0.069
+animacy_MvN_d            -0.420
+animacy_NvMF_d            0.172
+animacy_FvMN_d            0.099
+abstract_FvM_d            0.504
+abstract_FvN_d            0.407
+abstract_MvN_d           -0.104
+abstract_NvMF_d          -0.251
+abstract_FvMN_d           0.442
+config           lemma_nosw
+sex_FvM_p            0.0020
+sex_FvN_p            0.1124
+sex_MvN_p            0.1914
+sex_NvMF_p           0.7046
+sex_FvMN_p           0.0045
+animacy_FvM_p        0.0120
+animacy_FvN_p        0.5842
+animacy_MvN_p        0.0075
+animacy_NvMF_p       0.1414
+animacy_FvMN_p       0.3463
+abstract_FvM_p       0.0015
+abstract_FvN_p       0.0025
+abstract_MvN_p       0.5512
+abstract_NvMF_p      0.0320
+abstract_FvMN_p      0.0005

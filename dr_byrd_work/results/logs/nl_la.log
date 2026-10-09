@@ -1,0 +1,9 @@
+{'model': 'lemma_nosw_s1.model', 'real_d_FvM': np.float32(-0.3719461), 'null_median_absd': np.float32(0.35126358), 'null_95': np.float32(0.62655604), 'p_vs_null': np.float64(0.469061876247505)}
+{'model': 'lemma_nosw_s2.model', 'real_d_FvM': np.float32(-0.31242388), 'null_median_absd': np.float32(0.35994887), 'null_95': np.float32(0.6368975), 'p_vs_null': np.float64(0.5708582834331337)}
+{'model': 'lemma_nosw_s3.model', 'real_d_FvM': np.float32(-0.36001292), 'null_median_absd': np.float32(0.3592001), 'null_95': np.float32(0.6368267), 'p_vs_null': np.float64(0.499001996007984)}
+/home/claude/genderemb/axis_null.py:51: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  p = pd.concat(proj_all, axis=1).mean(1); gg = n.loc[p.index, "gender"]
+M: most 'male':    exercitus, terror, senatus, impetus, equitatus, nuntius, pons, gladius, metus, ictus, cupido, exitus
+M: most 'female':  lacus, humor, somnus, ludus, color, ramus, amor, digitus, fons, torus, uersus, capillus
+F: most 'male':    natio, seditio, seruitus, multitudo, condicio, pugna, uictoria, libertas, occasio, clades, ciuitas, licentia
+F: most 'female':  umbra, arbor, luna, gemma, lacrima, aedes, corona, foris, herba, mensa, cena, coma

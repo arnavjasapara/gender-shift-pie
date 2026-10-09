@@ -1,0 +1,55 @@
+models: [('lemma_nosw', 1), ('lemma_nosw', 2), ('lemma_nosw', 3), ('lemma_sw', 1), ('lemma_sw', 2), ('lemma_sw', 3), ('surface_nosw', 1), ('surface_nosw', 2), ('surface_nosw', 3), ('surface_sw', 1), ('surface_sw', 2), ('surface_sw', 3)]
+calibration: freq>=300, excluding ['person', 'animal'], supersense-tagged only
+loaded ('lemma_nosw', 1) 2546
+loaded ('lemma_nosw', 2) 2546
+loaded ('lemma_nosw', 3) 2546
+loaded ('lemma_sw', 1) 2546
+loaded ('lemma_sw', 2) 2546
+loaded ('lemma_sw', 3) 2546
+loaded ('surface_nosw', 1) 2530
+loaded ('surface_nosw', 2) 2530
+loaded ('surface_nosw', 3) 2530
+loaded ('surface_sw', 1) 2530
+loaded ('surface_sw', 2) 2530
+loaded ('surface_sw', 3) 2530
+calibration set 306  (opaque -ος MF, freq>=50: {'M': 157, 'F': 28})  broad set 2530
+stem-class-only baseline (balanced acc): 0.839   chance: 0.333
+('lemma_nosw', 1): acc 0.368  a-stem 0.541  sil 0.006
+('lemma_nosw', 2): acc 0.413  a-stem 0.499  sil 0.006
+('lemma_nosw', 3): acc 0.376  a-stem 0.515  sil 0.006
+('lemma_sw', 1): acc 0.508  a-stem 0.593  sil 0.018
+('lemma_sw', 2): acc 0.554  a-stem 0.634  sil 0.018
+('lemma_sw', 3): acc 0.583  a-stem 0.617  sil 0.019
+('surface_nosw', 1): acc 0.906  a-stem 0.894  sil 0.043
+('surface_nosw', 2): acc 0.912  a-stem 0.887  sil 0.043
+('surface_nosw', 3): acc 0.925  a-stem 0.901  sil 0.042
+('surface_sw', 1): acc 0.958  a-stem 0.894  sil 0.061
+('surface_sw', 2): acc 0.928  a-stem 0.891  sil 0.062
+('surface_sw', 3): acc 0.947  a-stem 0.871  sil 0.063
+/home/claude/genderemb/analyze.py:194: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  d["pull_own_rel"] = d["pull_own"] - d[[f"pull_{g}" for g in G]].mean(1)  # net of global drift
+/home/claude/genderemb/analyze.py:198: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  d["seed_noise_abs"] = n.abs().mean(1)
+/home/claude/genderemb/analyze.py:194: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  d["pull_own_rel"] = d["pull_own"] - d[[f"pull_{g}" for g in G]].mean(1)  # net of global drift
+/home/claude/genderemb/analyze.py:198: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  d["seed_noise_abs"] = n.abs().mean(1)
+                        sil                                           p                                 
+config           lemma_nosw lemma_sw surface_nosw surface_sw lemma_nosw lemma_sw surface_nosw surface_sw
+domain        n                                                                                         
+act           84     -0.002    0.035        0.085      0.097      0.020    0.002        0.002      0.002
+artifact      84     -0.019   -0.001       -0.044      0.023      0.150    0.002        0.551      0.002
+attribute     61      0.081    0.122        0.173      0.186      0.002    0.002        0.002      0.002
+body          86     -0.032   -0.021       -0.040      0.043      0.822    0.224        0.391      0.002
+cognition     59      0.014    0.022        0.106      0.149      0.008    0.010        0.002      0.002
+communication 65     -0.011    0.028        0.024      0.086      0.046    0.002        0.002      0.002
+event         19      0.100    0.132        0.184      0.180      0.018    0.006        0.014      0.004
+feeling       16      0.189    0.256        0.195      0.236      0.006    0.002        0.032      0.004
+food          18     -0.024    0.037       -0.042     -0.010      0.567    0.210        0.611      0.467
+group         29     -0.040   -0.004        0.062      0.041      0.323    0.040        0.002      0.002
+location      24     -0.067   -0.044       -0.053     -0.029      0.894    0.487        0.238      0.132
+object        32     -0.026   -0.024       -0.042      0.033      0.168    0.250        0.172      0.002
+possession    15     -0.038   -0.020        0.041      0.063      0.836    0.707        0.192      0.084
+state         71      0.052    0.073        0.117      0.106      0.002    0.002        0.002      0.002
+time          24     -0.033   -0.021        0.042      0.061      0.232    0.154        0.006      0.002
+done

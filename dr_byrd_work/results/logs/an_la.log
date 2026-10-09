@@ -1,0 +1,54 @@
+models: [('lemma_nosw', 1), ('lemma_nosw', 2), ('lemma_nosw', 3), ('lemma_sw', 1), ('lemma_sw', 2), ('lemma_sw', 3), ('surface_nosw', 1), ('surface_nosw', 2), ('surface_nosw', 3), ('surface_sw', 1), ('surface_sw', 2), ('surface_sw', 3)]
+calibration: freq>=175, excluding ['person', 'animal'], supersense-tagged only
+loaded ('lemma_nosw', 1) 1990
+loaded ('lemma_nosw', 2) 1990
+loaded ('lemma_nosw', 3) 1990
+loaded ('lemma_sw', 1) 1990
+loaded ('lemma_sw', 2) 1990
+loaded ('lemma_sw', 3) 1990
+loaded ('surface_nosw', 1) 1989
+loaded ('surface_nosw', 2) 1989
+loaded ('surface_nosw', 3) 1989
+loaded ('surface_sw', 1) 1989
+loaded ('surface_sw', 2) 1989
+loaded ('surface_sw', 3) 1989
+calibration set 401  (opaque O-us MF, freq>=10: {'M': 119, 'F': 6})  broad set 1989
+stem-class-only baseline (balanced acc): 0.896   chance: 0.333
+('lemma_nosw', 1): acc 0.480  a-stem 0.883  sil -0.006
+('lemma_nosw', 2): acc 0.462  a-stem 0.846  sil -0.007
+('lemma_nosw', 3): acc 0.478  a-stem 0.875  sil -0.006
+('lemma_sw', 1): acc 0.685  a-stem 0.733  sil -0.013
+('lemma_sw', 2): acc 0.697  a-stem 0.741  sil -0.016
+('lemma_sw', 3): acc 0.709  a-stem 0.725  sil -0.014
+('surface_nosw', 1): acc 0.794  a-stem 0.666  sil 0.001
+('surface_nosw', 2): acc 0.830  a-stem 0.750  sil 0.001
+('surface_nosw', 3): acc 0.818  a-stem 0.641  sil -0.000
+('surface_sw', 1): acc 0.892  a-stem 0.487  sil 0.021
+('surface_sw', 2): acc 0.919  a-stem 0.487  sil 0.019
+('surface_sw', 3): acc 0.907  a-stem 0.496  sil 0.022
+/home/claude/genderemb/analyze.py:194: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  d["pull_own_rel"] = d["pull_own"] - d[[f"pull_{g}" for g in G]].mean(1)  # net of global drift
+/home/claude/genderemb/analyze.py:198: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  d["seed_noise_abs"] = n.abs().mean(1)
+/home/claude/genderemb/analyze.py:194: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  d["pull_own_rel"] = d["pull_own"] - d[[f"pull_{g}" for g in G]].mean(1)  # net of global drift
+/home/claude/genderemb/analyze.py:198: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  d["seed_noise_abs"] = n.abs().mean(1)
+                         sil                                           p                                 
+config            lemma_nosw lemma_sw surface_nosw surface_sw lemma_nosw lemma_sw surface_nosw surface_sw
+domain        n                                                                                          
+act           165     -0.013    0.039       -0.007      0.072      0.138    0.002        0.002      0.002
+artifact      162     -0.027   -0.019       -0.078     -0.008      0.976    0.609        0.998      0.002
+attribute     155      0.093    0.123        0.152      0.178      0.002    0.002        0.002      0.002
+body          33      -0.047   -0.029       -0.120     -0.003      0.625    0.291        0.870      0.006
+cognition     50       0.001    0.021        0.004      0.058      0.022    0.002        0.024      0.002
+communication 65      -0.010    0.035       -0.024      0.066      0.038    0.002        0.092      0.002
+event         36       0.005    0.042        0.025      0.076      0.010    0.002        0.004      0.002
+feeling       34      -0.046    0.029       -0.080      0.082      0.637    0.002        0.587      0.002
+group         29      -0.026   -0.009       -0.038      0.003      0.212    0.066        0.104      0.018
+location      27      -0.050   -0.073       -0.108     -0.077      0.725    0.896        0.936      0.762
+object        28      -0.054   -0.012       -0.014     -0.003      0.519    0.056        0.014      0.006
+plant         11       0.032    0.027        0.129      0.086      0.323    0.321        0.172      0.136
+state         39       0.024    0.034        0.026      0.040      0.008    0.002        0.020      0.002
+substance     13       0.190    0.166        0.185      0.215      0.002    0.012        0.010      0.004
+done

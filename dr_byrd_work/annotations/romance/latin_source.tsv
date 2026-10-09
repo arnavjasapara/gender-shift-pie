@@ -1,0 +1,299 @@
+lang	lemma	latin_class	latin_etymon
+es	asunto	N	assumptum
+es	aumento	N	augmentum
+es	beneficio	N	beneficium
+es	cabo	N	caput
+es	centro	N	centrum
+es	comercio	N	commercium
+es	compromiso	N	compromissum
+es	cuerpo	N	corpus
+es	dato	N	datum
+es	derecho	N	directum
+es	diario	N	diarium
+es	documento	N	documentum
+es	edificio	N	aedificium
+es	ejemplo	N	exemplum
+es	elemento	N	elementum
+es	escenario	N	
+es	espacio	N	spatium
+es	estadio	N	stadium
+es	estudio	N	studium
+es	género	N	genus
+es	hecho	N	factum
+es	hospital	N	hospitale
+es	impuesto	N	impositum
+es	incremento	N	incrementum
+es	inicio	N	initium
+es	juicio	N	iudicium
+es	lado	N	latus
+es	material	N	materiale
+es	medio	N	medium
+es	momento	N	momentum
+es	municipio	N	municipium
+es	negocio	N	negotium
+es	nombre	N	nomen
+es	objeto	N	obiectum
+es	oro	N	aurum
+es	pacto	N	pactum
+es	peso	N	pensum
+es	plazo	N	placitum
+es	precio	N	pretium
+es	premio	N	praemium
+es	principio	N	principium
+es	problema	N	problema
+es	producto	N	productum
+es	programa	N	programma
+es	puesto	N	positum
+es	punto	N	punctum
+es	servicio	N	seruitium
+es	siglo	N	saeculum
+es	sistema	N	systema
+es	suelo	N	solum
+es	sábado	N	sabbatum
+es	teatro	N	theatrum
+es	territorio	N	territorium
+es	tiempo	N	tempus
+es	trabajo	N	tripalium
+es	vehículo	N	uehiculum
+es	voto	N	uotum
+es	acceso	M	accessus
+es	acto	M	actus
+es	aire	M	aer
+es	amor	M	amor
+es	artículo	M	articulus
+es	aspecto	M	aspectus
+es	año	M	annus
+es	campo	M	campus
+es	carácter	M	character
+es	caso	M	casus
+es	censo	M	census
+es	color	M	color
+es	condado	M	comitatus
+es	conflicto	M	conflictus
+es	contrato	M	contractus
+es	dinero	M	denarius
+es	disco	M	discus
+es	distrito	M	districtus
+es	domingo	M	
+es	día	M	
+es	efecto	M	effectus
+es	ejército	M	exercitus
+es	estado	M	status
+es	estilo	M	stilus
+es	favor	M	fauor
+es	fin	M	finis
+es	fondo	M	fundus
+es	honor	M	honor
+es	ingreso	M	ingressus
+es	juego	M	iocus
+es	julio	M	
+es	libro	M	liber
+es	mercado	M	mercatus
+es	mes	M	mensis
+es	modo	M	modus
+es	motor	M	motor
+es	mundo	M	mundus
+es	número	M	numerus
+es	paso	M	passus
+es	proceso	M	processus
+es	pueblo	M	populus
+es	puerto	M	portus
+es	recurso	M	recursus
+es	respecto	M	respectus
+es	río	M	riuus
+es	sector	M	sector
+es	texto	M	textus
+es	tipo	M	typus
+es	triunfo	M	triumphus
+es	término	M	terminus
+es	título	M	titulus
+es	uso	M	usus
+es	viernes	M	
+es	éxito	M	exitus
+es	ayuntamiento	D	
+es	crecimiento	D	
+es	movimiento	D	
+es	arma	FNpl	
+es	batalla	FNpl	
+es	fiesta	FNpl	
+es	obra	FNpl	
+es	hoja	FNpl	
+es	boda	FNpl	
+es	leña	FNpl	
+es	braza	FNpl	
+es	seña	FNpl	
+es	pera	FNpl	
+es	maravilla	FNpl	
+es	vela	FNpl	
+es	gesta	FNpl	
+es	agenda	FNpl	
+es	ceja	FNpl	
+es	entraña	FNpl	
+it	aumento	N	augmentum
+it	centro	N	centrum
+it	comma	N	comma
+it	commercio	N	commercium
+it	consiglio	N	consilium
+it	consorzio	N	consortium
+it	corpo	N	corpus
+it	credito	N	creditum
+it	criterio	N	criterium
+it	cuore	N	cor
+it	danno	N	damnum
+it	dato	N	datum
+it	debito	N	debitum
+it	decreto	N	decretum
+it	diritto	N	directum
+it	documento	N	documentum
+it	dubbio	N	dubium
+it	edificio	N	aedificium
+it	elemento	N	elementum
+it	esame	N	examen
+it	esempio	N	exemplum
+it	esercizio	N	exercitium
+it	esperimento	N	experimentum
+it	fatto	N	factum
+it	fenomeno	N	phaenomenon
+it	fiume	N	flumen
+it	genere	N	genus
+it	giorno	N	diurnum
+it	incremento	N	incrementum
+it	inizio	N	initium
+it	istituto	N	institutum
+it	mare	N	mare
+it	materiale	N	materiale
+it	merito	N	meritum
+it	mezzo	N	medium
+it	ministero	N	ministerium
+it	momento	N	momentum
+it	nome	N	nomen
+it	oggetto	N	obiectum
+it	onere	N	onus
+it	organo	N	organum
+it	oro	N	aurum
+it	ospedale	N	hospitale
+it	palazzo	N	palatium
+it	peso	N	pensum
+it	piano	N	planum
+it	posto	N	positum
+it	premio	N	praemium
+it	prezzo	N	pretium
+it	principio	N	principium
+it	problema	N	problema
+it	prodotto	N	productum
+it	programma	N	programma
+it	punto	N	punctum
+it	quadro	N	quadrum
+it	secolo	N	saeculum
+it	segno	N	signum
+it	servizio	N	seruitium
+it	sistema	N	systema
+it	spazio	N	spatium
+it	strumento	N	instrumentum
+it	studio	N	studium
+it	suolo	N	solum
+it	teatro	N	theatrum
+it	tema	N	thema
+it	tempo	N	tempus
+it	territorio	N	territorium
+it	ufficio	N	officium
+it	voto	N	uotum
+it	accesso	M	accessus
+it	agosto	M	
+it	ambito	M	ambitus
+it	amore	M	amor
+it	anno	M	annus
+it	aprile	M	
+it	articolo	M	articulus
+it	aspetto	M	aspectus
+it	atto	M	actus
+it	campo	M	campus
+it	carattere	M	character
+it	caso	M	casus
+it	codice	M	codex
+it	colore	M	color
+it	colpo	M	colaphus
+it	conto	M	computus
+it	contratto	M	contractus
+it	corso	M	cursus
+it	denaro	M	denarius
+it	dicembre	M	
+it	disco	M	discus
+it	effetto	M	effectus
+it	errore	M	error
+it	esercito	M	exercitus
+it	evento	M	euentus
+it	favore	M	fauor
+it	febbraio	M	
+it	flusso	M	fluxus
+it	fondo	M	fundus
+it	gennaio	M	
+it	gioco	M	iocus
+it	giro	M	gyrus
+it	giugno	M	
+it	grado	M	gradus
+it	ingresso	M	ingressus
+it	lavoro	M	labor
+it	libro	M	liber
+it	limite	M	limes
+it	luglio	M	
+it	luogo	M	locus
+it	maggio	M	
+it	marzo	M	
+it	mercato	M	mercatus
+it	mese	M	mensis
+it	modo	M	modus
+it	mondo	M	mundus
+it	muro	M	murus
+it	numero	M	numerus
+it	occhio	M	oculus
+it	ordine	M	ordo
+it	ottobre	M	
+it	passo	M	passus
+it	polo	M	polus
+it	popolo	M	populus
+it	porto	M	portus
+it	processo	M	processus
+it	progresso	M	progressus
+it	rispetto	M	respectus
+it	senso	M	sensus
+it	settembre	M	
+it	settore	M	sector
+it	soldo	M	solidus
+it	sole	M	sol
+it	stato	M	status
+it	successo	M	successus
+it	termine	M	terminus
+it	testo	M	textus
+it	titolo	M	titulus
+it	uso	M	usus
+it	vertice	M	uertex
+it	aggiornamento	D	
+it	emendamento	D	
+it	finanziamento	D	
+it	investimento	D	
+it	miglioramento	D	
+it	movimento	D	
+it	pagamento	D	
+it	provvedimento	D	
+it	regolamento	D	
+it	riferimento	D	
+it	trasferimento	D	
+it	versamento	D	
+it	arma	FNpl	
+it	opera	FNpl	
+it	festa	FNpl	
+it	battaglia	FNpl	
+it	foglia	FNpl	
+it	legna	FNpl	
+it	gioia	FNpl	
+it	meraviglia	FNpl	
+it	vela	FNpl	
+it	pera	FNpl	
+it	mela	FNpl	
+it	frutta	FNpl	
+it	gesta	FNpl	
+it	agenda	FNpl	
+it	vettovaglia	FNpl	
+it	biada	FNpl	
+it	vivanda	FNpl	

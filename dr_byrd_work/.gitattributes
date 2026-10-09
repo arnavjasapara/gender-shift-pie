@@ -1,0 +1,5 @@
+# keep Unix line endings in shell scripts so Git Bash can run them after a Windows checkout
+*.sh text eol=lf
+*.ps1 text eol=crlf
+*.py text eol=lf
+*.tsv text eol=lf

@@ -1,0 +1,9 @@
+{'model': 'lemma_nosw_s1.model', 'real_d_FvM': np.float32(0.16636781), 'null_median_absd': np.float32(0.16038325), 'null_95': np.float32(0.387561), 'p_vs_null': np.float64(0.48902195608782434)}
+{'model': 'lemma_nosw_s2.model', 'real_d_FvM': np.float32(0.11253465), 'null_median_absd': np.float32(0.16579464), 'null_95': np.float32(0.40617418), 'p_vs_null': np.float64(0.6367265469061876)}
+{'model': 'lemma_nosw_s3.model', 'real_d_FvM': np.float32(0.043331925), 'null_median_absd': np.float32(0.1716921), 'null_95': np.float32(0.38066825), 'p_vs_null': np.float64(0.8642714570858283)}
+/home/claude/genderemb/axis_null.py:51: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  p = pd.concat(proj_all, axis=1).mean(1); gg = n.loc[p.index, "gender"]
+M: most 'male':    ātman, kratu, raṇa, nidhi, vadha, agni, yama, ratha, manyu, jātavedas, stoma, kośa
+M: most 'female':  rasa, kopa, sūta, harṣa, tāpa, lepa, drava, kṣaṇa, sveda, gandha, jambīra, divasa
+F: most 'male':    yājyā, iṣṭi, bhūti, ūti, senā, vapā, tanū, paṅkti, āśis, śraddhā, pṛthivī, viś
+F: most 'female':  śilā, rātri, velā, vacā, nidrā, cintā, mūrchā, mṛd, yukti, niś, niśā, latā

@@ -1,0 +1,149 @@
+models: [('lemma_nosw', 1), ('lemma_nosw', 2), ('lemma_nosw', 3), ('lemma_sw', 1), ('lemma_sw', 2), ('lemma_sw', 3), ('surface_nosw', 1), ('surface_nosw', 2), ('surface_nosw', 3), ('surface_sw', 1), ('surface_sw', 2), ('surface_sw', 3)]
+calibration: freq>=80, excluding ['person', 'animal'], supersense-tagged only
+loaded ('lemma_nosw', 1) 1571
+loaded ('lemma_nosw', 2) 1571
+loaded ('lemma_nosw', 3) 1571
+loaded ('lemma_sw', 1) 1571
+loaded ('lemma_sw', 2) 1571
+loaded ('lemma_sw', 3) 1571
+loaded ('surface_nosw', 1) 1571
+loaded ('surface_nosw', 2) 1571
+loaded ('surface_nosw', 3) 1571
+loaded ('surface_sw', 1) 1571
+loaded ('surface_sw', 2) 1571
+loaded ('surface_sw', 3) 1571
+calibration set 426  (opaque -e MF, freq>=30: {'M': 44, 'F': 25})  broad set 1571
+stem-class-only baseline (balanced acc): 0.908   chance: 0.333
+/home/claude/genderemb/analyze.py:172: RuntimeWarning: Mean of empty slice
+  for g in G: r[f"affinity_{g}"] = aff[yc == g].mean()
+/usr/local/lib/python3.13/dist-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+/home/claude/genderemb/analyze.py:175: RuntimeWarning: Mean of empty slice
+  cents = {g: unit(X[yc == g].mean(0)) for g in G}
+/usr/local/lib/python3.13/dist-packages/numpy/_core/_methods.py:134: RuntimeWarning: invalid value encountered in divide
+  ret = um.true_divide(
+('lemma_nosw', 1): acc 0.492  a-stem 0.422  sil 0.004
+/home/claude/genderemb/analyze.py:172: RuntimeWarning: Mean of empty slice
+  for g in G: r[f"affinity_{g}"] = aff[yc == g].mean()
+/usr/local/lib/python3.13/dist-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+/home/claude/genderemb/analyze.py:175: RuntimeWarning: Mean of empty slice
+  cents = {g: unit(X[yc == g].mean(0)) for g in G}
+/usr/local/lib/python3.13/dist-packages/numpy/_core/_methods.py:134: RuntimeWarning: invalid value encountered in divide
+  ret = um.true_divide(
+('lemma_nosw', 2): acc 0.500  a-stem 0.514  sil 0.004
+/home/claude/genderemb/analyze.py:172: RuntimeWarning: Mean of empty slice
+  for g in G: r[f"affinity_{g}"] = aff[yc == g].mean()
+/usr/local/lib/python3.13/dist-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+/home/claude/genderemb/analyze.py:175: RuntimeWarning: Mean of empty slice
+  cents = {g: unit(X[yc == g].mean(0)) for g in G}
+/usr/local/lib/python3.13/dist-packages/numpy/_core/_methods.py:134: RuntimeWarning: invalid value encountered in divide
+  ret = um.true_divide(
+('lemma_nosw', 3): acc 0.493  a-stem 0.435  sil 0.004
+/home/claude/genderemb/analyze.py:172: RuntimeWarning: Mean of empty slice
+  for g in G: r[f"affinity_{g}"] = aff[yc == g].mean()
+/usr/local/lib/python3.13/dist-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+/home/claude/genderemb/analyze.py:175: RuntimeWarning: Mean of empty slice
+  cents = {g: unit(X[yc == g].mean(0)) for g in G}
+/usr/local/lib/python3.13/dist-packages/numpy/_core/_methods.py:134: RuntimeWarning: invalid value encountered in divide
+  ret = um.true_divide(
+('lemma_sw', 1): acc 0.700  a-stem 0.642  sil 0.017
+/home/claude/genderemb/analyze.py:172: RuntimeWarning: Mean of empty slice
+  for g in G: r[f"affinity_{g}"] = aff[yc == g].mean()
+/usr/local/lib/python3.13/dist-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+/home/claude/genderemb/analyze.py:175: RuntimeWarning: Mean of empty slice
+  cents = {g: unit(X[yc == g].mean(0)) for g in G}
+/usr/local/lib/python3.13/dist-packages/numpy/_core/_methods.py:134: RuntimeWarning: invalid value encountered in divide
+  ret = um.true_divide(
+('lemma_sw', 2): acc 0.694  a-stem 0.686  sil 0.017
+/home/claude/genderemb/analyze.py:172: RuntimeWarning: Mean of empty slice
+  for g in G: r[f"affinity_{g}"] = aff[yc == g].mean()
+/usr/local/lib/python3.13/dist-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+/home/claude/genderemb/analyze.py:175: RuntimeWarning: Mean of empty slice
+  cents = {g: unit(X[yc == g].mean(0)) for g in G}
+/usr/local/lib/python3.13/dist-packages/numpy/_core/_methods.py:134: RuntimeWarning: invalid value encountered in divide
+  ret = um.true_divide(
+('lemma_sw', 3): acc 0.674  a-stem 0.538  sil 0.018
+/home/claude/genderemb/analyze.py:172: RuntimeWarning: Mean of empty slice
+  for g in G: r[f"affinity_{g}"] = aff[yc == g].mean()
+/usr/local/lib/python3.13/dist-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+/home/claude/genderemb/analyze.py:175: RuntimeWarning: Mean of empty slice
+  cents = {g: unit(X[yc == g].mean(0)) for g in G}
+/usr/local/lib/python3.13/dist-packages/numpy/_core/_methods.py:134: RuntimeWarning: invalid value encountered in divide
+  ret = um.true_divide(
+('surface_nosw', 1): acc 0.956  a-stem 0.898  sil 0.091
+/home/claude/genderemb/analyze.py:172: RuntimeWarning: Mean of empty slice
+  for g in G: r[f"affinity_{g}"] = aff[yc == g].mean()
+/usr/local/lib/python3.13/dist-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+/home/claude/genderemb/analyze.py:175: RuntimeWarning: Mean of empty slice
+  cents = {g: unit(X[yc == g].mean(0)) for g in G}
+/usr/local/lib/python3.13/dist-packages/numpy/_core/_methods.py:134: RuntimeWarning: invalid value encountered in divide
+  ret = um.true_divide(
+('surface_nosw', 2): acc 0.975  a-stem 0.865  sil 0.095
+/home/claude/genderemb/analyze.py:172: RuntimeWarning: Mean of empty slice
+  for g in G: r[f"affinity_{g}"] = aff[yc == g].mean()
+/usr/local/lib/python3.13/dist-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+/home/claude/genderemb/analyze.py:175: RuntimeWarning: Mean of empty slice
+  cents = {g: unit(X[yc == g].mean(0)) for g in G}
+/usr/local/lib/python3.13/dist-packages/numpy/_core/_methods.py:134: RuntimeWarning: invalid value encountered in divide
+  ret = um.true_divide(
+('surface_nosw', 3): acc 0.968  a-stem 0.909  sil 0.093
+/home/claude/genderemb/analyze.py:172: RuntimeWarning: Mean of empty slice
+  for g in G: r[f"affinity_{g}"] = aff[yc == g].mean()
+/usr/local/lib/python3.13/dist-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+/home/claude/genderemb/analyze.py:175: RuntimeWarning: Mean of empty slice
+  cents = {g: unit(X[yc == g].mean(0)) for g in G}
+/usr/local/lib/python3.13/dist-packages/numpy/_core/_methods.py:134: RuntimeWarning: invalid value encountered in divide
+  ret = um.true_divide(
+('surface_sw', 1): acc 0.975  a-stem 0.896  sil 0.175
+/home/claude/genderemb/analyze.py:172: RuntimeWarning: Mean of empty slice
+  for g in G: r[f"affinity_{g}"] = aff[yc == g].mean()
+/usr/local/lib/python3.13/dist-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+/home/claude/genderemb/analyze.py:175: RuntimeWarning: Mean of empty slice
+  cents = {g: unit(X[yc == g].mean(0)) for g in G}
+/usr/local/lib/python3.13/dist-packages/numpy/_core/_methods.py:134: RuntimeWarning: invalid value encountered in divide
+  ret = um.true_divide(
+('surface_sw', 2): acc 0.977  a-stem 0.856  sil 0.172
+/home/claude/genderemb/analyze.py:172: RuntimeWarning: Mean of empty slice
+  for g in G: r[f"affinity_{g}"] = aff[yc == g].mean()
+/usr/local/lib/python3.13/dist-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+/home/claude/genderemb/analyze.py:175: RuntimeWarning: Mean of empty slice
+  cents = {g: unit(X[yc == g].mean(0)) for g in G}
+/usr/local/lib/python3.13/dist-packages/numpy/_core/_methods.py:134: RuntimeWarning: invalid value encountered in divide
+  ret = um.true_divide(
+('surface_sw', 3): acc 0.980  a-stem 0.876  sil 0.169
+/home/claude/genderemb/analyze.py:194: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  d["pull_own_rel"] = d["pull_own"] - d[[f"pull_{g}" for g in G]].mean(1)  # net of global drift
+/home/claude/genderemb/analyze.py:198: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  d["seed_noise_abs"] = n.abs().mean(1)
+/home/claude/genderemb/analyze.py:194: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  d["pull_own_rel"] = d["pull_own"] - d[[f"pull_{g}" for g in G]].mean(1)  # net of global drift
+/home/claude/genderemb/analyze.py:198: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  d["seed_noise_abs"] = n.abs().mean(1)
+                         sil                                           p                                 
+config            lemma_nosw lemma_sw surface_nosw surface_sw lemma_nosw lemma_sw surface_nosw surface_sw
+domain        n                                                                                          
+act           194      0.022    0.067        0.093      0.207      0.006    0.002        0.002      0.002
+artifact      152     -0.004    0.001        0.092      0.173      0.780    0.307        0.002      0.002
+attribute     73       0.043    0.102        0.107      0.263      0.004    0.002        0.002      0.002
+cognition     78       0.035    0.046        0.132      0.242      0.034    0.014        0.002      0.002
+communication 148     -0.001    0.024        0.090      0.188      0.455    0.008        0.002      0.002
+event         35      -0.026    0.008        0.114      0.152      0.930    0.291        0.002      0.002
+group         59      -0.016    0.002        0.094      0.152      0.900    0.381        0.002      0.002
+location      34       0.055    0.043        0.153      0.204      0.028    0.056        0.002      0.002
+object        18       0.033    0.039        0.092      0.139      0.190    0.198        0.060      0.004
+possession    23       0.032    0.028        0.137      0.274      0.168    0.190        0.002      0.002
+quantity      17       0.027   -0.015        0.031      0.091      0.242    0.579        0.253      0.080
+state         49       0.088    0.071        0.141      0.219      0.002    0.008        0.002      0.002
+time          37      -0.012   -0.002        0.102      0.178      0.774    0.439        0.004      0.002
+done
