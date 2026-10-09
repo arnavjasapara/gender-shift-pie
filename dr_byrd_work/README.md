@@ -42,6 +42,7 @@ put `PY=py` in front, e.g. `PY=py bash reproduce/latin.sh`. Times are rough, for
 | `reproduce/romance.sh` | `spanish italian` | ~1 h | §7, 9, 13 |
 | `reproduce/latin.sh` | `latin` | ~1 h | §7, 10, 11, 13 |
 | `reproduce/greek.sh` | `greek` | 1–2 h | §7, 11, 12, 13 |
+| `reproduce/scores.sh` | after sanskrit, greek, latin | ~5 min | per-word gender score tables (`results/scores/`) |
 | `reproduce/all.sh` | everything | most of a day | all of the above |
 
 Every step is printed as it runs (`+ python code/...`). Models are trained with all CPU cores, so
@@ -64,6 +65,7 @@ a rerun can differ from `results/` by about ±0.02 in accuracy (tested: a full L
 | `sexscore.py` | per-noun man→woman score with bootstrap interval |
 | `offsets.py` | how parallel the male→female pair offsets are |
 | `abstract_deriv.py` | abstractness by gender, derived vs. underived nouns (`sa`, `de`, `la`, `grc`) |
+| `score_table.py` | per-word scores: gender predicted from form vs. from meaning, neighbour vote, semantic surplus (`results/scores/`) |
 | `greek_decl2.py` | Greek second-declension groups (*-ος* M/F, *-ον* N) for `twoway.py` |
 | `whitaker_gender.py` | cross-checks LASLA genders against Whitaker's Words |
 | `subsample.py` | cuts a corpus to a given size (size-matching) |
