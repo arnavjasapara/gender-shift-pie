@@ -11,6 +11,7 @@ and prints a short check (row counts per language, any '?' damage in the formati
 Usage (PowerShell, from the dr_byrd_work folder):
   python code/export_nil.py --list                      # show the databases, to find DERBi's name
   python code/export_nil.py --db <database_name>        # export; asks for the MySQL password
+  python code/export_nil.py --js ..\..\DERBi_PIE\DERBi-PIE-web\core\db.js   # read the login from the app's db.js
   python code/export_nil.py --env ..\..\DERBi_PIE\.env   # or: take host/user/password/database from
                                                         # the DERBi web app's .env (nothing is printed)
 Options: --user (default root), --host (default localhost), --port (default 3306).
@@ -23,6 +24,7 @@ ap = argparse.ArgumentParser()
 ap.add_argument("--db"); ap.add_argument("--user", default="root")
 ap.add_argument("--host", default="localhost"); ap.add_argument("--port", type=int, default=3306)
 ap.add_argument("--list", action="store_true", help="list databases and exit")
+ap.add_argument("--js", help="read host/user/password/database from the web app's db.js (e.g. DERBi-PIE-web/core/db.js)")
 ap.add_argument("--env", help="read DB host/user/password/name from a .env file (e.g. DERBi_PIE/.env)")
 ap.add_argument("--out", default=os.path.join(os.path.dirname(__file__), "..", "private", "nil"))
 a = ap.parse_args()
@@ -48,6 +50,17 @@ if a.env:
     found = [k for k in env if any(t in k for t in ("DB", "MYSQL", "DATABASE"))]
     print(f"read {a.env}: user={a.user} host={a.host} database={a.db or '?'} "
           f"password={'found' if pw else 'NOT found'}   (DB-related keys present: {', '.join(found) or 'none'})")
+if a.js:
+    import re
+    src = open(a.js, encoding="utf-8-sig").read()
+    vals = dict(re.findall(r"""\b(host|user|password|database|port)\s*:\s*['"`]([^'"`]*)['"`]""", src))
+    envref = re.findall(r"\b(host|user|password|database)\s*:\s*process\.env\.(\w+)", src)
+    a.host = vals.get("host", a.host); a.user = vals.get("user", a.user)
+    a.db = a.db or vals.get("database"); a.port = int(vals.get("port", a.port))
+    if "password" in vals: pw = vals["password"]
+    print(f"read {a.js}: user={a.user} host={a.host} database={a.db or '?'} "
+          f"password={'found' if 'password' in vals else 'NOT found'}"
+          + (f"   (uses environment variables: {', '.join(k + '=' + v for k, v in envref)})" if envref else ""))
 if pw is None:
     pw = getpass.getpass(f"MySQL password for {a.user}@{a.host}: ")
 con = mysql.connector.connect(host=a.host, port=a.port, user=a.user, password=pw,
