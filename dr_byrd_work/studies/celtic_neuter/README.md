@@ -102,3 +102,25 @@ rest.
 - `stem_type` is a rough guess from the reconstructed stem's ending. Correct it where it matters.
 - Middle Irish gender is often variable. Record MF rather than forcing a choice; `stats` then falls
   back to the Modern Irish gender.
+
+## Wide version: every Old Irish neuter in Wiktionary
+
+```
+python code/celtic_lookup.py fetch        # also downloads Scottish Gaelic and Manx now
+python code/celtic_lookup.py wide         # writes private/celtic/celtic_wide.xlsx and prints the tables
+python code/celtic_lookup.py widestats    # tables again after you edit the sheet (exclude = x, sem_class)
+```
+
+English Wiktionary marks about 415 Old Irish nouns neuter. Most entries give the **Old Irish declension**
+(the synchronic class, e.g. `o-neut`, `s-neut`, `n-n`) and a **Descendants** list with the Middle Irish,
+Modern Irish, Scottish Gaelic and Manx forms. `wide` takes the descendants' genders from BuNaMo (Irish)
+and Wiktionary (the others). Where the word is also in NIL, it adds NIL's **etymological** stem class.
+The tables then show the outcome by each class separately. `class_mismatch` lists the nouns where the
+synchronic and etymological classes disagree (*leth*: o-stem in Old Irish, s-stem in NIL), which are
+the cases that show which class the reassignment followed.
+
+First run (10 Oct 2026, Modern Irish, 136 nouns with a gender): s- and n-stem neuters went feminine
+13 times out of 20, o-stem neuters 8 out of 70 (Fisher p ≈ 5 × 10⁻⁶). Among the class mismatches, *leth*
+(→ *leath* F) and *aicned* (→ *aigne* F) went feminine despite being o-stems in Old Irish. Only 141
+nouns have a Modern Irish descendant listed, so lost words drop out. Middle Irish coverage in
+Wiktionary is thin (27 forms).
