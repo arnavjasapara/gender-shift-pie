@@ -6,6 +6,8 @@ Greek, Latin, German, Russian, Spanish and Italian. It began as support for Kend
 on Sanskrit.
 
 - **Findings, with all numbers:** `RESULTS.md`
+- **Narrative write-up (9 Oct 2026), with case studies and next steps:** `WRITEUP.md`
+- **Celtic neuter-loss study (runs locally from the NIL file, no corpora):** `studies/celtic_neuter/README.md`
 - **Getting the corpora (not in git):** `DATA.md`, which has step-by-step instructions for Windows and Mac
 
 ## Quick start
@@ -66,6 +68,9 @@ a rerun can differ from `results/` by about ±0.02 in accuracy (tested: a full L
 | `offsets.py` | how parallel the male→female pair offsets are |
 | `abstract_deriv.py` | abstractness by gender, derived vs. underived nouns (`sa`, `de`, `la`, `grc`) |
 | `score_table.py` | per-word scores: gender predicted from form vs. from meaning, neighbour vote, semantic surplus (`results/scores/`) |
+| `export_nil.py` | exports DERBi PIE's NIL tables from MySQL into `private/nil/` (git-ignored); `--js` reads the login from the web app's `db.js` |
+| `nil_gender_match.py` | gender of each Latin/Greek/Sanskrit NIL reflex (corpus, or DERBi dictionary when the link is to the reflex itself), formations whose reflexes disagree, review workbook in `private/nil/` |
+| `nil_branch_compare.py` | Latin/Greek/Sanskrit nouns vs. the same NIL formation in all other branches, using NIL's own genders (`DERBi_PIE/data/etymological_dictionaries/NIL/nil_reflexes.csv`); review workbook in `private/nil/` |
 | `greek_decl2.py` | Greek second-declension groups (*-ος* M/F, *-ον* N) for `twoway.py` |
 | `whitaker_gender.py` | cross-checks LASLA genders against Whitaker's Words |
 | `subsample.py` | cuts a corpus to a given size (size-matching) |
