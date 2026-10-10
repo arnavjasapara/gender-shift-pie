@@ -26,7 +26,7 @@ Two steps, both run locally (no corpora, no embeddings needed):
 
 Outputs go to the git-ignored private/celtic/ folder (NIL is a published work).
 """
-import argparse, os, re, sys
+import argparse, os, re, sys, unicodedata
 from collections import Counter
 import pandas as pd
 
@@ -74,11 +74,14 @@ def nounish(gl):
 
 def stem_type(stem):
     """rough PIE stem class from NIL's reconstructed stem"""
-    s = re.sub(r"[\s*()]", "", stem).rstrip("-").lower()
+    s = re.sub(r"[\s*()?]", "", stem).rstrip("-").lower()
+    s = unicodedata.normalize("NFC", "".join(ch for ch in unicodedata.normalize("NFD", s) if ch not in "\u0301\u0300"))
     s = s.replace("ₒ", "o").replace("ₑ", "e")
-    rules = [(r"(m[eo]n|mn̥|mn)$", "men"), (r"(r̥|r)/(n̥|n)$|r/n$", "r/n"), (r"(e|o)s$", "s-stem"),
+    rules = [(r"(m[eo]n|mn̥|mn)$", "men"), (r"n̥t$", "nt-stem"), (r"n̥to$", "nt-o"), (r"(i̯o|ii̯o)$", "io-stem"),
+             (r"(n̥|[eo]n)$", "n-stem"), (r"(r̥|r)/(n̥|n)$|r/n$", "r/n"), (r"(e|o)s$", "s-stem"),
              (r"(tlo|tro|dʰlo|dʰro|tlom|trom)$", "tro/tlo"), (r"to$", "to"), (r"[^aeiouāēīōū]o$|o$", "o-stem"),
              (r"u$", "u-stem"), (r"i$", "i-stem"), (r"(eh₂|ah₂|h₂)$", "eh2")]
+    if re.search(r"i̯o/(e|a)h₂$", s): return "io/ieh2"
     if re.search(r"/(e|a)h₂$", s): return "o/eh2"          # NIL lists o- and eh2-forms together
     for pat, name in rules:
         if re.search(pat, s): return name
@@ -104,10 +107,12 @@ def candidates(a):
         for b, gb in other.groupby(other.lang.map(BRANCH)):
             gs = [c for g in gb.g for c in g if c in "MFNC"]
             if gs: votes[b] = Counter(gs).most_common(1)[0][0]
-        for x in oir.itertuples():
+        for gloss, same in oir.groupby("reflex_gloss", sort=False):   # spelling variants (áu/ó, teg/tech) = one noun
+            x = next(same.itertuples())
             rows.append({
                 "formation": key, "root": x.root, "pie_stem": x.stem.strip(), "stem_type": stem_type(x.stem),
-                "oir": x.reflex, "oir_gender_nil": x.g, "oir_gloss": x.reflex_gloss, "oir_uncertain": x.unc,
+                "oir": x.reflex, "oir_variants": ", ".join(same.reflex.iloc[1:]), "oir_gender_nil": "/".join(dict.fromkeys(same.g)),
+                "oir_gloss": gloss, "oir_uncertain": x.unc,
                 "brit_reflexes": fmt(brit),
                 "brit_gender": (brit_g.most_common(1)[0][0] if len(brit_g) == 1 or
                                 (brit_g and brit_g.most_common(2)[0][1] > brit_g.most_common(2)[-1][1]) else
@@ -115,8 +120,20 @@ def candidates(a):
                 "mir_nil": fmt(mir), "nir_nil": fmt(nir),
                 "other_branches": "; ".join(f"{b} {g}" for b, g in sorted(votes.items())),
                 # to fill in by hand
-                "mir_gender": "", "nir_gender": "", "brit_gender_checked": "", "sem_class": "", "notes": ""})
+                "mir_gender": "", "nir_gender": "", "brit_gender_checked": "", "sem_class": "", "fill_status": "",
+                "notes": ""})
     df = pd.DataFrame(rows)
+    # draft values (Claude, from memory, NOT checked against dictionaries): annotations/celtic/draft_fill.tsv
+    if os.path.exists(a.drafts):
+        dr = pd.read_csv(a.drafts, sep="\t", dtype=str, keep_default_na=False, comment="#").set_index("oir")
+        for i, row in df.iterrows():
+            if row.oir not in dr.index: continue
+            d = dr.loc[row.oir]
+            for col in ("nir_gender", "brit_gender_checked", "sem_class"):
+                if d[col]: df.at[i, col] = d[col]
+            if d.nir_gender or d.brit_gender_checked:
+                df.at[i, "fill_status"] = "draft"
+            if d.note: df.at[i, "notes"] = "draft: " + d.note
     os.makedirs(a.out, exist_ok=True)
     df.to_csv(os.path.join(a.out, "celtic_neuter_candidates.tsv"), sep="\t", index=False)
     readme = pd.DataFrame({"README": [
@@ -129,6 +146,11 @@ def candidates(a):
         "word did not survive.",
         "brit_gender_checked = M or F if you confirm or correct NIL's Brittonic gender (leave blank to use NIL's).",
         "sem_class = optional free label (e.g. body, place, substance, abstract, artifact) for a breakdown by meaning.",
+        "Values marked fill_status = 'draft' were pre-filled by Claude from memory (annotations/celtic/draft_fill.tsv) "
+        "and are UNVERIFIED: check each against the dictionary, correct it, and change fill_status to 'checked'. "
+        "'stats --checked_only' ignores rows that are still drafts. A '?' after a gender marks a low-confidence draft.",
+        "sem_class drafts: VN = verbal/action noun; the others are rough meaning classes.",
+        "Spelling variants of one Old Irish noun (same formation and gloss) share one row; see oir_variants.",
         "Then run: python code/celtic_neuter.py stats",
         "Rows with brit_gender 'split' have Brittonic reflexes of both genders; check by hand."]})
     xl = os.path.join(a.out, "celtic_neuter_review.xlsx")
@@ -147,6 +169,11 @@ def stats(a):
     import numpy as np
     from scipy.stats import fisher_exact
     df = pd.read_excel(a.sheet, sheet_name="Old Irish neuters", dtype=str).fillna("")
+    if "fill_status" in df:
+        n_draft = sum(df.fill_status.str.strip() == "draft")
+        if a.checked_only: df = df[df.fill_status.str.strip() != "draft"]
+        print(f"rows still marked draft (unverified): {n_draft}" + ("  -> excluded" if a.checked_only else "  -> included; use --checked_only to drop them"))
+    for col in ("brit_gender_checked", "mir_gender", "nir_gender"): df[col] = df[col].str.replace("?", "", regex=False)
     df["brit"] = df.brit_gender_checked.where(df.brit_gender_checked.str.strip() != "", df.brit_gender).str.strip().str.upper()
     # Irish outcome: Middle Irish if it has already chosen M or F, else Modern Irish
     mir = df.mir_gender.str.strip().str.upper(); nir = df.nir_gender.str.strip().str.upper()
@@ -176,6 +203,8 @@ def stats(a):
 ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
 sp = ap.add_subparsers(dest="cmd", required=True)
 c = sp.add_parser("candidates"); c.add_argument("--nil_source", default=DEFAULT_NIL); c.add_argument("--out", default=OUT)
+c.add_argument("--drafts", default=os.path.join(here, "annotations", "celtic", "draft_fill.tsv"))
 s = sp.add_parser("stats"); s.add_argument("--sheet", default=os.path.join(OUT, "celtic_neuter_review.xlsx"))
+s.add_argument("--checked_only", action="store_true", help="ignore rows whose fill_status is still 'draft'")
 a = ap.parse_args()
 candidates(a) if a.cmd == "candidates" else stats(a)

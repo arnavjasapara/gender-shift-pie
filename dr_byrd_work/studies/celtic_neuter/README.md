@@ -38,10 +38,18 @@ with NIL's genders, any Middle or Modern Irish reflex NIL lists, and one gender 
 | `brit_gender_checked` | M or F, only to confirm or correct NIL's Brittonic gender | GPC (Welsh), Breton/Cornish dictionaries |
 | `sem_class` | optional label (body, place, substance, abstract, artifact…) | your judgement |
 
+**Drafts.** `candidates` pre-fills `nir_gender`, some `brit_gender_checked` and a draft `sem_class` from
+`annotations/celtic/draft_fill.tsv`. Claude typed these values from memory; none has been checked
+against a dictionary. Those rows have `fill_status = draft`. Check each value, correct it, and set
+`fill_status` to `checked`. A `?` after a gender marks a low-confidence draft. `VN` in `sem_class`
+marks verbal or action nouns. Spelling variants of one noun (áu/ó, teg/tech) share a row, listed in
+`oir_variants`.
+
 Then:
 
 ```
-python code/celtic_neuter.py stats
+python code/celtic_neuter.py stats                  # all filled rows
+python code/celtic_neuter.py stats --checked_only   # only rows you have verified
 ```
 
 This prints the Irish × Brittonic 2 × 2 table, the agreement rate against the chance rate implied by
@@ -50,10 +58,10 @@ type and meaning class with at least 8 nouns, and writes `private/celtic/celtic_
 
 ## What a first run on NIL shows (10 Oct 2026)
 
-- 52 Old Irish nouns marked neuter in NIL (44 formations). 20 have a Brittonic reflex with a known
-  gender and 2 more have Brittonic reflexes of both genders. NIL lists a Middle or Modern Irish reflex for only 2, so the
+- 46 Old Irish nouns marked neuter in NIL (44 formations), after merging spelling variants. 19 have a
+  Brittonic reflex with a known gender and 2 more have Brittonic reflexes of both genders. NIL lists a Middle or Modern Irish reflex for only 2, so the
   Irish side has to come from eDIL.
-- **Brittonic sent nearly all of them to the masculine: 19 of 20.** With a margin that lopsided,
+- **Brittonic sent nearly all of them to the masculine: 18 of 19.** With a margin that lopsided,
   agreement with Irish will mostly reflect how many neuters Irish made masculine, and kappa has little
   room to move. The informative cases are the Brittonic feminines (*mkymr. bad* F ← OIr *bath* N) and
   the Irish neuters that became feminine.
