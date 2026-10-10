@@ -45,6 +45,24 @@ against a dictionary. Those rows have `fill_status = draft`. Check each value, c
 marks verbal or action nouns. Spelling variants of one noun (áu/ó, teg/tech) share a row, listed in
 `oir_variants`.
 
+**Automatic checks.** Most drafts can be checked against open dictionary data on your own computer:
+
+```
+python code/celtic_lookup.py fetch    # one-time download (~60 MB) into corpora/celtic/ (git-ignored)
+python code/celtic_lookup.py check    # fills *_auto columns in the review sheet; keeps a backup
+```
+
+- **Modern Irish:** gender from BuNaMo, the Irish National Morphology Database (Měchura 2014; about
+  30,000 nouns, the data behind teanglann.ie), for the form in `nir_form`. This checks the gender of the
+  form; whether that form really continues the Old Irish word is still a judgement to check.
+- **Welsh, Breton, Cornish, Old Irish, Middle Irish:** gender from English Wiktionary, via the
+  kaikki.org extracts. Old Irish coverage is fair; Middle Irish coverage is thin.
+- Rows where every drafted value is confirmed get `fill_status = auto-checked`. Rows where a source
+  disagrees get `CONFLICT`, and `auto_check` explains why. Rows you have marked `checked` are never
+  changed. An empty `nir_gender` is filled from BuNaMo when BuNaMo gives a single gender.
+- **Middle Irish gender (eDIL) has no open machine-readable source,** so `mir_gender` is still a manual
+  step.
+
 Then:
 
 ```

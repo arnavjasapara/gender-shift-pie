@@ -120,7 +120,7 @@ def candidates(a):
                 "mir_nil": fmt(mir), "nir_nil": fmt(nir),
                 "other_branches": "; ".join(f"{b} {g}" for b, g in sorted(votes.items())),
                 # to fill in by hand
-                "mir_gender": "", "nir_gender": "", "brit_gender_checked": "", "sem_class": "", "fill_status": "",
+                "mir_gender": "", "nir_form": "", "nir_gender": "", "brit_gender_checked": "", "sem_class": "", "fill_status": "",
                 "notes": ""})
     df = pd.DataFrame(rows)
     # draft values (Claude, from memory, NOT checked against dictionaries): annotations/celtic/draft_fill.tsv
@@ -129,7 +129,7 @@ def candidates(a):
         for i, row in df.iterrows():
             if row.oir not in dr.index: continue
             d = dr.loc[row.oir]
-            for col in ("nir_gender", "brit_gender_checked", "sem_class"):
+            for col in ("nir_form", "nir_gender", "brit_gender_checked", "sem_class"):
                 if d[col]: df.at[i, col] = d[col]
             if d.nir_gender or d.brit_gender_checked:
                 df.at[i, "fill_status"] = "draft"
@@ -170,7 +170,7 @@ def stats(a):
     from scipy.stats import fisher_exact
     df = pd.read_excel(a.sheet, sheet_name="Old Irish neuters", dtype=str).fillna("")
     if "fill_status" in df:
-        n_draft = sum(df.fill_status.str.strip() == "draft")
+        n_draft = sum(df.fill_status.str.strip() == "draft")   # 'auto-checked' (celtic_lookup.py) and 'checked' count as verified
         if a.checked_only: df = df[df.fill_status.str.strip() != "draft"]
         print(f"rows still marked draft (unverified): {n_draft}" + ("  -> excluded" if a.checked_only else "  -> included; use --checked_only to drop them"))
     for col in ("brit_gender_checked", "mir_gender", "nir_gender"): df[col] = df[col].str.replace("?", "", regex=False)
